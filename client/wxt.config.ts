@@ -22,6 +22,9 @@ export default defineConfig({
         default_locale: "en",
         name: "__MSG_extName__",
         description: "__MSG_extDescription__",
+        content_security_policy: {
+            "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' ws://localhost:* ws://127.0.0.1:* wss://* http://*.geoguessr.com/ ws://archipelago.gg:*/"
+        },
         web_accessible_resources: [
             { matches: ["*://*.geoguessr.com/*"], resources: ["/icon/128.png"] }
         ]

@@ -1,3 +1,12 @@
+# 0.2.4
+
+This release includes:
+- geoguessr-archipelago extension v0.2.4
+- Geoguessr apworld v0.2.2
+
+## Bugfixes
+- Fixes a connection issue on self-hosted games (#59)
+
 # 0.2.3
 
 This release includes:
