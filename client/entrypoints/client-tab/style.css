@@ -71,7 +71,10 @@ th {
   width: 3em;
 }
 
-#map-column,
+#map-column {
+  width: 250px;
+}
+
 #progression-column,
 #locations-remaining-column {
   width: 200px;
