@@ -1,5 +1,6 @@
 import { CountriesThresholdsScales } from "./thresholds"
 import { AreaLocations } from "@/entrypoints/common/config/area-map"
+import fivekSeal from '~/assets/seal_5k.svg'
 import bronzeMedal from '~/assets/medal_bronze.svg'
 import silverMedal from '~/assets/medal_silver.svg'
 import goldMedal from '~/assets/medal_gold.svg'
@@ -33,13 +34,6 @@ export function getScaledThresholds(areaNameKey: string): Record<GACMedal, numbe
 }
 
 export function getAreaLocationIcon(location: AreaLocations, height: number = 25) {
-    if (location == AreaLocations.FiveK) {
-        const fivekSpan = document.createElement("span")
-        fivekSpan.textContent = "[5K]"
-        fivekSpan.style.fontWeight = "bold"
-        return fivekSpan
-    }
-
     const medalIcon = document.createElement("img")
     switch (location) {
         case AreaLocations.Bronze:
@@ -54,6 +48,8 @@ export function getAreaLocationIcon(location: AreaLocations, height: number = 25
         case AreaLocations.Platinum:
             medalIcon.src = platinumMedal
             break
+        case AreaLocations.FiveK:
+            medalIcon.src = fivekSeal
     }
     medalIcon.height = height
     return medalIcon
