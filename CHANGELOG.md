@@ -4,6 +4,9 @@ This release includes:
 - geoguessr-archipelago extension v0.2.4
 - Geoguessr apworld v0.2.2
 
+## Features
+- Add an icon to replace 5K text (#60)
+
 ## Bugfixes
 - Fixes a connection issue on self-hosted games (#59)
 
