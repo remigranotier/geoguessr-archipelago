@@ -1,5 +1,5 @@
-import { NUMBER_OF_ROUNDS, PERFECT_SCORE } from "@/entrypoints/common/config/area-map"
-import { GACMedal, getMedalIcon } from "@/entrypoints/common/config/medals"
+import { AreaLocations, NUMBER_OF_ROUNDS, PERFECT_SCORE } from "@/entrypoints/common/config/area-map"
+import { GACMedal, getAreaLocationIcon, getMedalIcon } from "@/entrypoints/common/config/medals"
 import { RoundFinishedMessage } from "@/entrypoints/common/messages"
 import { GACGameType, GeoguessrGameStatus, type GACMap, type GACResponse } from "@/entrypoints/common/models"
 
@@ -46,7 +46,8 @@ function createMedalDebugButton(map: GACMap, medalLevel: GACMedal) {
 
 function createFiveKDebugButton(map: GACMap) {
     let button: HTMLButtonElement = document.createElement("button")
-    button.textContent = "5K"
+    const fivekIcon = getAreaLocationIcon(AreaLocations.FiveK, 20)
+    button.appendChild(fivekIcon)
     button.onclick = async (_event) => {
         const roundFinishedMessage = new RoundFinishedMessage(
             GeoguessrGameStatus.FINISHED,

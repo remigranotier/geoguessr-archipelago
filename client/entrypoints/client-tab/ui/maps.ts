@@ -169,7 +169,7 @@ function addProgressionInfo(progressionCell: HTMLElement, map: GACMap) {
     const gameTypeInLink = map.progression.gameType == GACGameType.Challenge ? "results" : "game"
     const progressionContentDiv = document.createElement("div")
     progressionContentDiv.className = "map-progression-with-seed"
-    progressionContentDiv.style.gap = "3px"
+    progressionContentDiv.style.gap = "0.5em"
 
     if (map.progression.bestSeed != "") {
         const linkElement = document.createElement("a")
@@ -189,9 +189,7 @@ function addProgressionInfo(progressionCell: HTMLElement, map: GACMap) {
 
 
     if (map.progression.fivekDone) {
-        const fivekDiv = document.createElement("div")
-        fivekDiv.appendChild(getAreaLocationIcon(AreaLocations.FiveK))
-        progressionContentDiv.appendChild(fivekDiv)
+        progressionContentDiv.appendChild(getAreaLocationIcon(AreaLocations.FiveK))
     }
 
     progressionCell.appendChild(progressionContentDiv)

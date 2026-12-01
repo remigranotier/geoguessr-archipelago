@@ -4,7 +4,6 @@ const DEFAULT_COLOR = "rgb(0, 0, 0, 0)"
 const DONE_COLOR = "rgba(0, 255, 255, 0.3)"
 
 export function renderHintTable() {
-    console.debug("Rendering hints")
     const hints = globalThis.gameState.hints
 
     const hintsDiv = document.getElementById("hint-div")!
