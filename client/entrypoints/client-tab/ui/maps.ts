@@ -45,7 +45,9 @@ function renderGoalTracker() {
         medalIcons.appendChild(bronzeIcon)
         medalIcons.appendChild(silverIcon)
         medalIcons.appendChild(goldIcon)
-        medalIcons.appendChild(platinumIcon)
+        if (globalThis.gameState.configData.include_platinums) {
+            medalIcons.appendChild(platinumIcon)
+        }
         goalStatusContent.innerHTML = `${medalIcons.outerHTML} - ${totalMedalCount}/${globalThis.gameState.configData.medal_count}`
         goalStatus.style.backgroundColor = "rgba(0, 0, 0, 0.5)"
         if (totalMedalCount >= (globalThis.gameState.configData.medal_count as number)) {
