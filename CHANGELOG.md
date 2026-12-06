@@ -6,6 +6,7 @@ This release includes:
 
 ## Bugfixes
 - Fixes a platinum medal displayedd when not collectible (#61)
+- Some balancing fixes (#62)
 
 # 0.2.4
 
