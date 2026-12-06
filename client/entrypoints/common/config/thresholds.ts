@@ -9,7 +9,7 @@ export const CountriesThresholdsScales: Record<string, number> = {
     "estonia": 0.7,
     "finland": 0.7,
     "hungary": 0.5,
-    "ireland": 0.7,
+    "ireland": 0.6,
     "jersey": 0.7,
     "latvia": 0.7,
     "lithuania": 0.5,
