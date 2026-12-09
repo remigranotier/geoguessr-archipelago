@@ -234,11 +234,12 @@ export default defineBackground(() => {
     void browser.runtime.sendMessage(new SendNewLogMessage(renderNodes(nodes)));
   })
 
-  apClient.deathLink.on("deathReceived", (_source, _time, _cause) => {
+  apClient.deathLink.on("deathReceived", (_source, _time, cause) => {
     if (!apClient.deathLink.enabled) {
       return
     }
 
+    void browser.runtime.sendMessage(new SendNewLogMessage(`Death received: ${cause ?? ""}`))
     void browser.runtime.sendMessage(new SendSoundEffectMessage(SoundEffectType.DeathReceived))
     void storage.setItem<boolean>("local:death-link", true)
     setTimeout(() => {
