@@ -30,7 +30,7 @@ function createMedalDebugButton(map: GACMap, medalLevel: GACMedal) {
             map.gamemode,
             map.areaMap.mapId,
             map.areaMap.mapName,
-            0,
+            10,
             NUMBER_OF_ROUNDS,
             map.medalThresholds[medalLevel],
         )
@@ -58,7 +58,7 @@ function createFiveKDebugButton(map: GACMap) {
             map.areaMap.mapName,
             PERFECT_SCORE,
             NUMBER_OF_ROUNDS,
-            0,
+            10,
         )
         const roundFinishedResponse: GACResponse = await browser.runtime.sendMessage(roundFinishedMessage)
         console.debug("[DEBUG] RoundFinishedMessage correctly sent")

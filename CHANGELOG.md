@@ -4,6 +4,9 @@ This release includes:
 - geoguessr-archipelago extension v0.2.5
 - Geoguessr apworld v0.2.2
 
+## Features
+- Adds sending death link on 0 score (#63)
+
 ## Bugfixes
 - Fixes a platinum medal displayedd when not collectible (#61)
 - Some balancing fixes (#62)

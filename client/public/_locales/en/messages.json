@@ -736,5 +736,16 @@
     },
     "nextMedal": {
         "message": "Next medal:"
+    },
+    "deathLinkReasonMessage": {
+        "message": "$PLAYER$ got a big ol' goose egg on $MAP$.",
+        "placeholders": {
+            "player": {
+                "content": "$1"
+            },
+            "map": {
+                "content": "$2"
+            }
+        }
     }
 }

@@ -736,5 +736,16 @@
     },
     "nextMedal": {
         "message": "Prochaine médaille :"
+    },
+    "deathLinkReasonMessage": {
+        "message": "$PLAYER$ a fait un zéro pointé sur la map $MAP$.",
+        "placeholders": {
+            "player": {
+                "content": "$1"
+            },
+            "map": {
+                "content": "$2"
+            }
+        }
     }
 }
