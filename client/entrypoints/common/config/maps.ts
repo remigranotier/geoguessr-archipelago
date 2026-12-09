@@ -116,7 +116,7 @@ allMaps.push(
     new AreaMap({ kind: "country", continentNumber: ContinentNumber.North_America, countryNumber: NorthAmericaCountryNumber.Panama }, "panama", "661540c3571cd7b57987330c", "Coupe de la Ligue - Panama"),
     new AreaMap({ kind: "country", continentNumber: ContinentNumber.North_America, countryNumber: NorthAmericaCountryNumber.Puerto_Rico }, "puertoRico", "66153dd7f727ae23d55002b9", "Coupe de la Ligue - Puerto Rico"),
     new AreaMap({ kind: "country", continentNumber: ContinentNumber.North_America, countryNumber: NorthAmericaCountryNumber.United_States }, "usa", "66153e71ee6a46d2f47df5d9", "Coupe de la Ligue - United States of America"),
-    new AreaMap({ kind: "country", continentNumber: ContinentNumber.North_America, countryNumber: NorthAmericaCountryNumber.United_States_Virgin_Islands }, "usVirginIslands", "66153c2ab63d5c03c1edb4ba", "Coupe de la Ligue - US Virgin Islands"),
+    new AreaMap({ kind: "country", continentNumber: ContinentNumber.North_America, countryNumber: NorthAmericaCountryNumber.United_States_Virgin_Islands }, "usVirginIslands", "66153c2ab63d5c03c1edb4ba", "Coupe de la Ligue - U.S Virgin Islands"),
 
     // South America maps
     new AreaMap({ kind: "continent", continentNumber: ContinentNumber.South_America }, "southAmerica", "69369c4ea92b1c6d29fe244a", "Coupe de la Ligue - South America"),
