@@ -113,6 +113,15 @@ export async function handleRoundFinishedMessage(message: RoundFinishedMessage) 
         locationsToCheck.push(map.areaMap.baseLocationId + AreaLocations.FiveK)
     }
 
+    if (message.roundScore == 0) {
+        const playerName = apClient.players.self.name
+        const mapName = browser.i18n.getMessage(map.areaMap.areaNameKey as "@@extension_id")
+        apClient.deathLink.sendDeathLink(
+            playerName,
+            browser.i18n.getMessage("deathLinkReasonMessage", [playerName, mapName])
+        )
+    }
+
     if (message.totalScore >= map.medalThresholds[GACMedal.Bronze]) {
         locationsToCheck.push(map.areaMap.baseLocationId + AreaLocations.Bronze)
     }
