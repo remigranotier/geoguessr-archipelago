@@ -134,7 +134,7 @@ function getThresholdTextDiv(nextMedal: GACMedal, map: GACMap) {
 
 function renderThresholdDivText(roundStatusPanel: Element) {
     const thresholdDiv = getOrCreateThresholdDiv(roundStatusPanel)
-    const mapName = roundStatusPanel.querySelector("[class^=_mapTitleText_]")?.textContent
+    const mapName = document.querySelector("[data-qa='hud-map-name']")?.textContent
 
     if (mapName === undefined) {
         console.warn("Could not find map name in page")
