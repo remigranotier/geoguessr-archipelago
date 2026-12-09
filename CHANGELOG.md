@@ -8,8 +8,9 @@ This release includes:
 - Adds sending death link on 0 score (#63)
 
 ## Bugfixes
-- Fixes a platinum medal displayedd when not collectible (#61)
+- Fixes a platinum medal displayed when not collectible (#61)
 - Some balancing fixes (#62)
+- Fixes geoguessr GUI update (#64)
 
 # 0.2.4
 
