@@ -1,3 +1,14 @@
+# 0.2.6
+
+This release includes:
+- geoguessr-archipelago extension v0.2.6
+- Geoguessr apworld v0.2.2
+
+## Bugfixes
+
+- Fixed Next medal panel disappearing on load (#65)
+- Fixed typo in tips (#66)
+
 # 0.2.5
 
 This release includes:
