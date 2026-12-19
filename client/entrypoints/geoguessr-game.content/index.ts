@@ -17,7 +17,6 @@ export default defineContentScript({
 
         const appearanceObserver = new MutationObserver(() => {
             const roundStatusPanel = document.querySelector("[class^=_panel_]");
-            console.debug("Checking for round status panel appearance")
             if (roundStatusPanel !== null && roundStatusPanel.querySelector(`#${THRESHOLD_DIV_ID}`) === null) {
                 console.debug("Appearance OK");
                 void displayThresholds(roundStatusPanel);
