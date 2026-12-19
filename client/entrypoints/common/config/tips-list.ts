@@ -202,7 +202,7 @@ export const QUESTIONABLE_TIPS_FR: string[] = [
 export const SPECIAL_TIPS_FR: string[] = [
     `Le code téléphonique de la ville de San Luis Potosi au Mexique est (444).`,
     `Les maisons de briques françaises se trouvent principalement au nord du pays.`,
-    `La majeure partie de l'Ukraine est couverte par une voicture rouge avec une longue antenne.`,
+    `La majeure partie de l'Ukraine est couverte par une voiture rouge avec une longue antenne.`,
     `Le tiers nord du Chili est couvert par le désert d'Atacama, l'endroit le plus sec sur Terre.`,
     `En Norvège, les véhicules utilitaires de petite taille ont une plaque d'immatriculation verte.`,
     `Les abbréviations d'état Brésiliens, souvent présents dans les adresses, sont visibles sur google maps si vous dézoomez suffisamment.`,
