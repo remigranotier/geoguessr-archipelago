@@ -15,25 +15,12 @@ export default defineContentScript({
     main() {
         window.addEventListener('message', handleGeoguessrGameFinishedMessage);
 
-        const appearanceObserver = new MutationObserver((_mutationsList, observer) => {
+        const appearanceObserver = new MutationObserver(() => {
             const roundStatusPanel = document.querySelector("[class^=_panel_]");
             console.debug("Checking for round status panel appearance")
-            if (roundStatusPanel !== null) {
+            if (roundStatusPanel !== null && roundStatusPanel.querySelector(`#${THRESHOLD_DIV_ID}`) === null) {
                 console.debug("Appearance OK");
                 void displayThresholds(roundStatusPanel);
-                observer.disconnect();
-                disappearanceObserver.observe(roundStatusPanel.parentElement!, { childList: true });
-            }
-        });
-
-        const disappearanceObserver = new MutationObserver((_mutationsList, observer) => {
-            const roundStatusPanel = document.querySelector("[class^=_panel_]");
-            console.debug("Checking for round status panel disappearance")
-            if (roundStatusPanel === null) {
-                console.debug("Disppearance OK");
-                observer.disconnect();
-                const inGameLayout = document.querySelector("[class^=_layout_]")!;
-                appearanceObserver.observe(inGameLayout, { childList: true });
             }
         });
 
