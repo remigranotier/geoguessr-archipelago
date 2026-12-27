@@ -8,6 +8,7 @@ This release includes:
 
 - Fixed Next medal panel disappearing on load (#65)
 - Fixed typo in tips (#66)
+- Fixed refused connections on other hosts than archipelago.gg (#67)
 
 # 0.2.5
 
