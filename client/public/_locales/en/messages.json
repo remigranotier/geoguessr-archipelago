@@ -319,7 +319,7 @@
         "message": "<p>Scale the medal objective thresholds, in percentage. For example, 50% will lower the thresholds to half their original value. 100% will keep everything as is. </p>"
     },
     "yamlDeathLinkEnabledTooltip": {
-        "message": "<p>Enable or not DeathLink: whenever a DeathLink-tagged game sends a death to the server, having this enabled will send an Antarctica guess on all opened games of Geoguessr.</p><p>There are no conditions that send deaths from Geoguessr, for now.</p>"
+        "message": "<p>Enable or not DeathLink: whenever a DeathLink-tagged game sends a death to the server, having this enabled will send an Antarctica guess on all opened games of Geoguessr.</p><p>A death will also be sent on a score of 0 on any map, if enabled.</p>"
     },
     "locationsRemainingTooltip": {
         "message": "<p>The remaining locations are locations that hide items to send to other players.</p><p>If the associated item is already collected by the player (for example, if they have finished already), then the location will appear greyed in the remaining locations.</p>"

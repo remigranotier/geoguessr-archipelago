@@ -152,7 +152,7 @@ class DeathLinkEnabled(Toggle):
     A setting to enable DeathLink: whenever a DeathLink-tagged game sends a death to the server,
     having this enabled will send an Antarctica guess on all opened games of Geoguessr.
 
-    There are no conditions that send deaths from Geoguessr, for now.
+    A death will also be sent on a score of 0 on any map, if enabled.
     """
 
     display_name = "Enable DeathLink"
